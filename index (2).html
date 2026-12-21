@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="soft">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF5F0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="X Salon">
+<meta name="description" content="X Salon — احجزي ميعادك في أقرب صالون في إسكندرية، حجز فوري والدفع كاش في الصالون.">
+<title>X Salon — احجزي في صالونك</title>
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script>(function(){try{var q=new URLSearchParams(location.search);var p=JSON.parse(localStorage.getItem('xs.profile')||'{}');var t=q.get('theme')||p.theme||'soft';document.documentElement.setAttribute('data-theme',t==='night'?'night':'soft');}catch(e){}})();</script>
+<style>
+:root{--r:22px;--r-sm:14px;--r-xs:10px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html[data-theme="night"]{--bg:#0B0B10;--bg2:#12121B;--card:#181822;--card2:#1F1F2B;--line:#2A2A38;--text:#F6F4FF;--muted:#93939F;--accent:#B7A6FF;--accent2:#A8F0D0;--grad:linear-gradient(100deg,#B7A6FF 0%,#A8F0D0 100%);--on-accent:#191129;--chip:#23232F;--chip-on:#2E2A44;--shadow:0 18px 40px rgba(0,0,0,.5);--hero1:#2A2440;--hero2:#173A34;--ok:#A8F0D0}
+html[data-theme="soft"]{--bg:#FFF5F0;--bg2:#FDEDE6;--card:#FFFFFF;--card2:#FFF9F6;--line:#F5E4DA;--text:#3A2A24;--muted:#9E857A;--accent:#ED7A5A;--accent2:#F6AE95;--grad:linear-gradient(100deg,#ED7A5A 0%,#F6A98C 100%);--on-accent:#FFFFFF;--chip:#FFFFFF;--chip-on:#FFE6DA;--shadow:0 16px 34px rgba(205,150,130,.20);--hero1:#FCE3D8;--hero2:#F8EDE4;--ok:#3F9C7A}
+body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;margin:0;transition:background .25s ease,color .25s ease}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(120% 60% at 50% -10%,var(--bg2),transparent 70%);pointer-events:none;z-index:0}
+.wrap{max-width:520px;margin:0 auto;min-height:100vh;position:relative;z-index:1;padding-bottom:104px}
+.wrap.has-bottombar{padding-bottom:150px}
+@media(min-width:560px){body{background:var(--bg2)}.wrap{background:var(--bg);box-shadow:0 0 60px rgba(0,0,0,.08)}}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 18px 8px}
+.tb-title{font-size:20px;font-weight:700;letter-spacing:-.2px}
+.tb-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);display:grid;place-items:center;cursor:pointer;flex:0 0 auto;transition:transform .15s}
+.icon-btn:active{transform:scale(.94)}
+svg{width:18px;height:18px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.icon-btn svg{width:19px;height:19px}
+.screen{padding:6px 18px 0}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:14px 0 12px}
+.searchbar input{flex:1;border:0;outline:0;background:transparent;color:var(--text);font-family:inherit;font-size:14px}
+.searchbar input::placeholder{color:var(--muted)}
+.searchbar svg{width:18px;height:18px;stroke:var(--muted);fill:none;stroke-width:1.9;stroke-linecap:round}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--chip);color:var(--text);border-radius:999px;padding:8px 15px;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:all .18s}
+.chip[aria-pressed="true"]{background:var(--grad);border-color:transparent;color:var(--on-accent);box-shadow:0 6px 16px rgba(183,166,255,.25)}
+.sec-title{display:flex;align-items:baseline;justify-content:space-between;margin:16px 2px 10px}
+.sec-title h2{font-size:15px;font-weight:700;margin:0}
+.sec-title span{font-size:12px;color:var(--muted)}
+.salon-card{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;margin-bottom:12px;cursor:pointer;transition:transform .15s,border-color .15s;text-align:right}
+.salon-card:active{transform:scale(.99)}
+.thumb{width:78px;height:78px;border-radius:16px;flex:0 0 auto;background:var(--grad);display:grid;place-items:center;font-family:'Outfit',sans-serif;font-weight:800;font-size:24px;color:#1b1330;position:relative;overflow:hidden}
+html[data-theme="soft"] .thumb{color:#fff}
+.thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 80% at 20% 15%,rgba(255,255,255,.55),transparent 60%)}
+.thumb span{position:relative;z-index:1}
+.sc-main{flex:1;min-width:0}
+.sc-name{font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px}
+.sc-meta{font-size:12px;color:var(--muted);margin-top:3px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.sc-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:8px;gap:8px}
+.price{font-size:13px;font-weight:700}
+.price small{font-size:11px;font-weight:500;color:var(--muted)}
+.badge{font-size:11px;font-weight:700;padding:3px 8px;border-radius:8px;background:var(--chip-on);color:var(--text)}
+.badge.live{background:rgba(168,240,208,.18);color:var(--ok)}
+html[data-theme="soft"] .badge.live{background:#E9F6EF;color:#2F8A67}
+.stars{color:#F3B33D;font-size:12px;letter-spacing:.5px}
+.hero{position:relative;border-radius:var(--r);overflow:hidden;height:190px;background:linear-gradient(140deg,var(--hero1),var(--hero2));margin-bottom:-28px;display:grid;place-items:center}
+.hero .mono{font-family:'Outfit',sans-serif;font-size:64px;font-weight:800;color:var(--accent);opacity:.9;letter-spacing:-2px}
+.hero .hero-btns{position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between}
+.hero .live-dot{position:absolute;bottom:44px;right:12px;font-size:11px;background:rgba(0,0,0,.45);color:#fff;padding:4px 9px;border-radius:999px;backdrop-filter:blur(6px)}
+.detail-head{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:0 6px}
+.detail-head h1{margin:0;font-size:19px;font-weight:800}
+.muted{color:var(--muted)}
+.tiny{font-size:12px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 2px;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border-bottom:0}
+.row .lbl{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:13px}
+.row .lbl svg{width:17px;height:17px;stroke:currentColor}
+.row .val{font-weight:700;font-size:14px;text-align:left}
+.svc{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 14px;border:1px solid var(--line);border-radius:16px;margin-bottom:9px;background:var(--card);cursor:pointer;transition:all .15s}
+.svc[aria-pressed="true"]{border-color:transparent;background:var(--chip-on);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.svc .n{font-weight:700;font-size:14px}
+.svc .d{font-size:11.5px;color:var(--muted);margin-top:2px}
+.svc .p{font-weight:800;font-size:14px;white-space:nowrap}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{flex:0 0 auto;min-width:62px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:9px 6px;background:var(--card);cursor:pointer;font-family:inherit;color:var(--text);transition:all .15s}
+.day b{display:block;font-size:15px}
+.day span{font-size:11px;color:var(--muted)}
+.day[aria-pressed="true"]{background:var(--grad);border-color:transparent;color:var(--on-accent)}
+.day[aria-pressed="true"] span{color:var(--on-accent);opacity:.8}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.time{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:11px 6px;font-family:inherit;font-size:13px;font-weight:600;color:var(--text);cursor:pointer;transition:all .15s}
+.time[aria-pressed="true"]{background:var(--grad);border-color:transparent;color:var(--on-accent)}
+.time:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:16px;padding:16px;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;transition:transform .15s,opacity .2s}
+.btn:active{transform:scale(.985)}
+.btn-primary{background:var(--grad);color:var(--on-accent);box-shadow:0 10px 26px rgba(183,166,255,.28)}
+html[data-theme="soft"] .btn-primary{box-shadow:0 10px 26px rgba(237,122,90,.28)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn-ghost.danger{color:#E4695E;border-color:rgba(228,105,94,.35)}
+.bottom-bar{position:fixed;bottom:0;left:0;right:0;z-index:40;background:linear-gradient(to top,var(--bg) 55%,transparent);padding:12px 18px calc(14px + env(safe-area-inset-bottom))}
+.bottom-bar .inner{max-width:520px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.bb-price{flex:0 0 auto;text-align:right;line-height:1.25}
+.bb-price small{display:block;font-size:11px;color:var(--muted)}
+.bb-price b{font-size:16px}
+.tabbar{position:fixed;bottom:0;left:0;right:0;z-index:30;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+.tabbar .inner{max-width:520px;margin:0 auto;display:flex;justify-content:space-around}
+.tab{background:none;border:0;color:var(--muted);font-family:inherit;font-size:11px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 14px;cursor:pointer;border-radius:12px}
+.tab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tab[aria-current="page"]{color:var(--accent)}
+.seg{display:flex;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:transparent;color:var(--muted);font-family:inherit;font-size:13px;font-weight:700;padding:11px 8px;border-radius:11px;cursor:pointer;transition:all .18s}
+.seg button[aria-pressed="true"]{background:var(--grad);color:var(--on-accent);box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.profile{display:flex;align-items:center;gap:12px}
+.avatar{width:52px;height:52px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:20px;color:var(--on-accent);flex:0 0 auto}
+.pf-name{font-weight:800;font-size:16px}
+.pf-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.pill{font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(168,240,208,.18);color:var(--ok)}
+html[data-theme="soft"] .pill{background:#E9F6EF;color:#2F8A67}
+.check-wrap{display:grid;place-items:center;padding:26px 0 10px}
+.check{width:86px;height:86px;border-radius:50%;background:var(--grad);display:grid;place-items:center;box-shadow:0 14px 34px rgba(183,166,255,.35)}
+.check svg{width:40px;height:40px;stroke:var(--on-accent);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.code-box{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center;margin:16px 0}
+.code-box small{display:block;color:var(--muted);font-size:11.5px;margin-bottom:4px}
+.code-box b{font-family:'Outfit',sans-serif;font-size:24px;letter-spacing:1px}
+.bk{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin-bottom:12px}
+.bk-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.bk-code{font-family:'Outfit',sans-serif;font-weight:800;font-size:13px;color:var(--accent)}
+.bk-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:8px}
+.bk-meta b{color:var(--text);font-weight:700}
+.empty{text-align:center;padding:48px 20px;color:var(--muted);font-size:13.5px}
+.empty svg{width:52px;height:52px;stroke:var(--line);fill:none;stroke-width:1.4;margin-bottom:10px}
+.toast{position:fixed;left:50%;bottom:110px;transform:translate(-50%,20px);background:var(--card2);color:var(--text);border:1px solid var(--line);padding:12px 18px;border-radius:14px;font-size:13px;font-weight:600;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;z-index:80;max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sheet-bg{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:90;display:grid;place-items:end center;animation:fade .2s}
+.sheet{width:100%;max-width:520px;background:var(--card);border-radius:26px 26px 0 0;padding:22px 18px calc(22px + env(safe-area-inset-bottom));animation:up .28s ease}
+@keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:none;opacity:1}}
+.sheet h3{margin:0 0 4px;font-size:18px}
+.sheet p{margin:0 0 16px;color:var(--muted);font-size:13px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12.5px;color:var(--muted);margin-bottom:6px;font-weight:600}
+.field input{width:100%;border:1px solid var(--line);background:var(--card2);color:var(--text);border-radius:14px;padding:14px;font-family:inherit;font-size:15px;outline:0}
+.field input:focus{border-color:var(--accent)}
+#map{height:330px;border-radius:var(--r);border:1px solid var(--line);margin-bottom:14px;z-index:0}
+.leaflet-container{font-family:'Cairo',sans-serif;border-radius:var(--r)}
+.pin{background:var(--accent);border-radius:50% 50% 50% 4px;transform:rotate(45deg);width:18px;height:18px;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.map-note{font-size:12px;color:var(--muted);margin:-4px 2px 12px}
+.toggle{width:46px;height:27px;border-radius:999px;border:0;background:var(--line);position:relative;cursor:pointer;transition:background .2s;flex:0 0 auto}
+.toggle::after{content:"";position:absolute;top:3px;right:3px;width:21px;height:21px;border-radius:50%;background:#fff;transition:transform .2s}
+.toggle[aria-checked="true"]{background:#4CC38A}
+.toggle[aria-checked="false"]{background:#E4695E}
+.toggle[aria-checked="true"]::after{transform:translateX(-19px)}
+.logo{font-family:'Outfit',sans-serif;font-weight:800;font-size:17px;letter-spacing:-.4px;display:flex;align-items:center;gap:7px}
+.logo i{width:26px;height:26px;border-radius:9px;background:var(--grad);display:grid;place-items:center;font-style:normal;font-size:14px;color:var(--on-accent)}
+
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>window.XS_DATA={"_meta":{"source":"Google Sheet «صالونات الكوافير الحريمي - إسكندرية» — 49 صالون (16 A و33 B+)","verified":["name","area","address","phone","category","rating","reviews","branches","maps_url","lat","lng"],"estimated":["services + prices — أسعار سوق واقعية، تتأكد من كل صالون","hours — افتراضي","tags"],"phase1":15,"updated":"2026-12-21","total":21},"salons":[{"id":"elzamalkawy-salon","name":"Elzamalkawy Salon","area":"الشاطبي","address":"Nazlet Abou Saeda","phone":"+20 12 73075097","category":"A","rating":5.0,"reviews":114,"branches":null,"maps_url":"https://www.google.com/maps/place/Elzamalkawy+Salon/data=!4m7!3m6!1s0x14f5c5bb338cc56d:0x8a9fc0bf84d066cb!8m2!3d31.2202894!4d29.969625!16s%2Fg%2F11f66d559w!19sChIJbcWMM7vF9RQRy2bQhL_An4o","lat":31.2202894,"lng":29.969625,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":250,"duration_min":60},{"name":"سشوار وتصفيف","price":200,"duration_min":45},{"name":"صبغة كاملة","price":950,"duration_min":120},{"name":"هايلايت","price":1100,"duration_min":150},{"name":"بروتين","price":2500,"duration_min":180},{"name":"مكياج سهرة","price":700,"duration_min":75}],"from_price":200,"tags":["حجز فوري"],"phase1":true},{"id":"somy-salon","name":"Somy SALON","area":"سيدي جابر","address":"170 Tiba, Sidi Gaber","phone":"+20 12 86078212","category":"B+","rating":5.0,"reviews":17,"branches":null,"maps_url":"https://www.google.com/maps/place/Somy+SALON/data=!4m7!3m6!1s0x14f5c58d526695dd:0xfee445364cccd476!8m2!3d31.2193951!4d29.9324889!16s%2Fg%2F11k93syd78!19sChIJ3ZVmUo3F9RQRdtTMTDZF5P4","lat":31.2193951,"lng":29.9324889,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":200,"duration_min":60},{"name":"سشوار وتصفيف","price":170,"duration_min":45},{"name":"صبغة كاملة","price":800,"duration_min":120},{"name":"هايلايت","price":900,"duration_min":150},{"name":"بروتين","price":2000,"duration_min":180},{"name":"مكياج سهرة","price":550,"duration_min":75}],"from_price":170,"tags":["حجز فوري"],"phase1":false},{"id":"kandaka-kandaka-spa-beauty","name":"(KanDaka) Kandaka Spa & Beauty - كنداكة سبا","area":"المنتزه","address":"801 El-Gaish Rd, Al Mandarah Bahri, Montaza 2","phone":"+20 12 06066577","category":"A","rating":4.9,"reviews":4182,"branches":null,"maps_url":"https://www.google.com/maps/place/%28KanDaka%29+Kandaka+Spa+%26+Beauty+-+%D9%83%D9%86%D8%AF%D8%A7%D9%83%D8%A9+%D8%B3%D8%A8%D8%A7%E2%80%AD/data=!4m7!3m6!1s0x14f5d150ee24fa63:0x179df1e8d240453f!8m2!3d31.2791581!4d30.0090195!16s%2Fg%2F11krttbq8_!19sChIJY_ok7lDR9RQRP0VA0ujxnRc","lat":31.2791581,"lng":30.0090195,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"حمام مغربي","price":600,"duration_min":90},{"name":"مساج استرخاء","price":450,"duration_min":60},{"name":"عناية بالبشرة","price":700,"duration_min":60},{"name":"قص وتصفيف","price":300,"duration_min":60},{"name":"سشوار وتصفيف","price":250,"duration_min":45},{"name":"صبغة كاملة","price":1300,"duration_min":120}],"from_price":250,"tags":["حجز فوري","سبا"],"phase1":true},{"id":"cut-salon","name":"CUT Salon (كوت صالون)","area":"جليم","address":"جليم: شارع ممدوح عبد الرزاق، أمام نادي التجاريين | كامب شيزار: شارع فرح متفرع من طريق الجيش","phone":"03 5861483 / 010 12126899","category":"A","rating":4.9,"reviews":741,"branches":"فرعان (جليم + كامب شيزار)","maps_url":"https://www.google.com/maps/place/CUT+Salon+-+Gleem/data=!4m7!3m6!1s0x14f5c50068d062fb:0x4c1eacf13c6e3a4c!8m2!3d31.2399378!4d29.9560969!16s%2Fg%2F11vrw3pqj3!19sChIJ-2LQaADF9RQRTDpuPPGsHkw","lat":31.2399378,"lng":29.9560969,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":320,"duration_min":60},{"name":"سشوار وتصفيف","price":260,"duration_min":45},{"name":"صبغة كاملة","price":1250,"duration_min":120},{"name":"هايلايت","price":1450,"duration_min":150},{"name":"بروتين","price":3100,"duration_min":180},{"name":"مكياج سهرة","price":950,"duration_min":75},{"name":"مانيكير","price":350,"duration_min":45}],"from_price":260,"tags":["حجز فوري","فرعان"],"phase1":true},{"id":"wujoh-by-ys","name":"WUJOH by YS","area":"فلمنج","address":"Giesh road","phone":"+20 12 11720804","category":"A","rating":4.9,"reviews":731,"branches":null,"maps_url":"https://www.google.com/maps/place/WUJOH+by+YS/data=!4m7!3m6!1s0xa8d9cc2a65ca6823:0xe1601bcd6d034bfc!8m2!3d31.2372926!4d29.9536726!16s%2Fg%2F11yzp96b6p!19sChIJI2jKZSrM2agR_EsDbc0bYOE","lat":31.2372926,"lng":29.9536726,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":350,"duration_min":60},{"name":"سشوار وتصفيف","price":280,"duration_min":45},{"name":"صبغة كاملة","price":1300,"duration_min":120},{"name":"هايلايت","price":1500,"duration_min":150},{"name":"بروتين","price":3200,"duration_min":180},{"name":"مكياج عرايس","price":2500,"duration_min":150}],"from_price":280,"tags":["حجز فوري"],"phase1":true},{"id":"salon-6","name":"مارينا بيوتي سنتر — فرد وعلاج الشعر بالأرجان","area":"كامب شيزار","address":"قبل الكنسيه بشارعين، خلف ش 30، ش 45","phone":"+20 12 79093799","category":"A","rating":4.9,"reviews":166,"branches":null,"maps_url":"https://www.google.com/maps/place/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7+%D8%A8%D9%8A%D9%88%D8%AA%D9%89+%D8%B3%D9%86%D8%AA%D8%B1%D9%84%D9%81%D8%B1%D8%AF+%D9%88%D8%B9%D9%84%D8%A7%D8%AC+%D8%A7%D9%84%D8%B4%D8%B9%D8%B1+%D8%A8%D8%A7%D9%84%D8%A7%D8%B1%D8%AC%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14f5da9df1bdb11d:0xba6a0864779fc1de!8m2!3d31.2605893!4d30.0106152!16s%2Fg%2F1ts2lwdk!19sChIJHbG98Z3a9RQR3sGfd2QIaro","lat":31.2605893,"lng":30.0106152,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":240,"duration_min":60},{"name":"سشوار وتصفيف","price":190,"duration_min":45},{"name":"صبغة كاملة","price":900,"duration_min":120},{"name":"علاج بالارجان","price":1400,"duration_min":90},{"name":"بروتين","price":2400,"duration_min":180},{"name":"مكياج سهرة","price":650,"duration_min":75}],"from_price":190,"tags":["حجز فوري"],"phase1":false},{"id":"the-pamper-corner","name":"The Pamper Corner","area":"رشدي","address":"35 Abdelkader Ragab St, Roushdy","phone":"+20 10 64329902","category":"A","rating":4.9,"reviews":148,"branches":null,"maps_url":"https://www.google.com/maps/place/The+Pamper+Corner/data=!4m7!3m6!1s0x14f5c5000d0ca82b:0x51f6291bb248de79!8m2!3d31.2255079!4d29.9500197!16s%2Fg%2F11vq932gpp!19sChIJK6gMDQDF9RQRed5Ishsp9lE","lat":31.2255079,"lng":29.9500197,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":280,"duration_min":60},{"name":"سشوار وتصفيف","price":220,"duration_min":45},{"name":"صبغة كاملة","price":1100,"duration_min":120},{"name":"مانيكير وباديكير","price":350,"duration_min":60},{"name":"إزالة شعر","price":250,"duration_min":45},{"name":"حواجب","price":120,"duration_min":20}],"from_price":120,"tags":["حجز فوري"],"phase1":true},{"id":"ahmed-aroma-beauty-salon","name":"Ahmed aroma beauty salon","area":"كفر عبده","address":"35 Abd El-Qader Ragab Basha, Sidi Gaber","phone":"+20 12 24247399","category":"B+","rating":4.9,"reviews":87,"branches":null,"maps_url":"https://www.google.com/maps/place/Ahmed+aroma+beauty+salon/data=!4m7!3m6!1s0x14f5c5002da84acb:0xb9fbe3f9b69ad000!8m2!3d31.2254524!4d29.9498157!16s%2Fg%2F11yj7xwxpr!19sChIJy0qoLQDF9RQRANCatvnj-7k","lat":31.2254524,"lng":29.9498157,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":180,"duration_min":60},{"name":"سشوار وتصفيف","price":150,"duration_min":45},{"name":"صبغة كاملة","price":700,"duration_min":120},{"name":"هايلايت","price":800,"duration_min":150},{"name":"بروتين","price":1800,"duration_min":180},{"name":"مكياج سهرة","price":500,"duration_min":75}],"from_price":150,"tags":["حجز فوري"],"phase1":true},{"id":"brazilian-artist-alexandria","name":"Brazilian Artist Alexandria","area":"سموحة","address":"smouha heights, 56 Mohammed Fawzi Moaz, 21500","phone":"+20 12 70003030","category":"A","rating":4.8,"reviews":557,"branches":null,"maps_url":"https://www.google.com/maps/place/Brazilian+Artist+Alexandria/data=!4m7!3m6!1s0x14f5c547e9cf3b93:0x2431eea9c641e0f!8m2!3d31.2114669!4d29.9377683!16s%2Fg%2F11tx1rrf31!19sChIJkzvP6UfF9RQRDx5knOoeQwI","lat":31.2114669,"lng":29.9377683,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"بروتين برازيلي","price":3500,"duration_min":240},{"name":"كيراتين","price":3000,"duration_min":180},{"name":"علاج شعر","price":1200,"duration_min":90},{"name":"قص وتصفيف","price":300,"duration_min":60},{"name":"سشوار وتصفيف","price":250,"duration_min":45},{"name":"صبغة كاملة","price":1200,"duration_min":120}],"from_price":250,"tags":["حجز فوري"],"phase1":true},{"id":"lomyen-beauty-and-spa","name":"Lomyen Beauty & Spa","area":"جليم","address":"جليم شارع مصطفي فهمي بعد مستشفي الشروق بجوار صيدلية, 17 Mostafa Fahmy, ST","phone":"+20 12 27792762","category":"A","rating":4.8,"reviews":498,"branches":null,"maps_url":"https://www.google.com/maps/place/Lomyen+Beauty+%26+Spa/data=!4m7!3m6!1s0x14f5c54dcb1990b5:0xa758f89d3a1cae79!8m2!3d31.2393304!4d29.9611071!16s%2Fg%2F11x12pwbp3!19sChIJtZAZy03F9RQRea4cOp34WKc","lat":31.2393304,"lng":29.9611071,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"حمام مغربي","price":550,"duration_min":90},{"name":"مساج استرخاء","price":400,"duration_min":60},{"name":"قص وتصفيف","price":300,"duration_min":60},{"name":"سشوار وتصفيف","price":250,"duration_min":45},{"name":"صبغة كاملة","price":1200,"duration_min":120},{"name":"بروتين","price":3000,"duration_min":180}],"from_price":250,"tags":["حجز فوري","سبا"],"phase1":true},{"id":"salon-11","name":"بيوتي سنتر جيجي السعودي","area":"سان ستيفانو","address":"أمام مستشفي سيتي لوران، 10 شارع سرهنلك","phone":"","category":"A","rating":4.8,"reviews":211,"branches":null,"maps_url":"https://www.google.com/maps/place/%D8%A8%D9%8A%D9%88%D8%AA%D9%8A+%D8%B3%D9%86%D8%AA%D8%B1+%D8%AC%D9%8A%D8%AC%D9%8A+%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x14f5dbe498f32eed:0x59b3bf452e3a771e!8m2!3d31.2470621!4d29.9750182!16s%2Fg%2F11v3kv4rtv!19sChIJ7S7zmOTb9RQRHnc6LkW_s1k","lat":31.2470621,"lng":29.9750182,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":250,"duration_min":60},{"name":"سشوار وتصفيف","price":200,"duration_min":45},{"name":"صبغة كاملة","price":950,"duration_min":120},{"name":"هايلايت","price":1100,"duration_min":150},{"name":"بروتين","price":2500,"duration_min":180},{"name":"مكياج سهرة","price":700,"duration_min":75}],"from_price":200,"tags":["حجز فوري"],"phase1":true},{"id":"tonyandmounir-beauty-lounge","name":"Tony&Mounir Beauty Lounge","area":"سان ستيفانو","address":"6 Al Kazeno","phone":"+20 15 56756297","category":"B+","rating":4.8,"reviews":58,"branches":null,"maps_url":"https://www.google.com/maps/place/Tony%26Mounir+Beauty+Lounge/data=!4m7!3m6!1s0x14f5c50003fa6f3d:0x895771d80a8f41ca!8m2!3d31.2453305!4d29.9662644!16s%2Fg%2F11yhjk2h67!19sChIJPW_6AwDF9RQRykGPCthxV4k","lat":31.2453305,"lng":29.9662644,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":250,"duration_min":60},{"name":"سشوار وتصفيف","price":210,"duration_min":45},{"name":"صبغة كاملة","price":950,"duration_min":120},{"name":"هايلايت","price":1050,"duration_min":150},{"name":"بروتين","price":2400,"duration_min":180},{"name":"مكياج سهرة","price":750,"duration_min":75}],"from_price":210,"tags":["حجز فوري"],"phase1":true},{"id":"salon-13","name":"بيوتى سنتر منصور التونسى","area":"محطة الرمل","address":"5WX3+MG4، شارع نجيب الريحاني","phone":"+20 3 4817315","category":"A","rating":4.7,"reviews":188,"branches":null,"maps_url":"https://www.google.com/maps/place/%D8%A8%D9%8A%D9%88%D8%AA%D9%89+%D8%B3%D9%86%D8%AA%D8%B1+%D9%85%D9%86%D8%B5%D9%88%D8%B1+%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%89%E2%80%AD/data=!4m7!3m6!1s0x14f5c3ed7052d0ef:0x20ea2ef75628c41e!8m2!3d31.1991377!4d29.9038165!16s%2Fg%2F11fl0ywh0h!19sChIJ79BScO3D9RQRHsQoVvcu6iA","lat":31.1991377,"lng":29.9038165,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":220,"duration_min":60},{"name":"سشوار وتصفيف","price":180,"duration_min":45},{"name":"صبغة كاملة","price":850,"duration_min":120},{"name":"هايلايت","price":950,"duration_min":150},{"name":"بروتين","price":2200,"duration_min":180},{"name":"مكياج سهرة","price":600,"duration_min":75}],"from_price":180,"tags":["حجز فوري"],"phase1":false},{"id":"la-belle-dame","name":"La Belle Dame","area":"سيدي بشر","address":"أمام محمصة طأطأ، 16 شارع محمود العيسوي سيدي بشر بحرى متفرع من شارع محمد نجيب برج العيسوى هاوس","phone":"+20 3 5499379","category":"A","rating":4.7,"reviews":137,"branches":null,"maps_url":"https://www.google.com/maps/place/La+Belle+Dame/data=!4m7!3m6!1s0x14f5dab0c4af4d77:0xda0a0937d9a4d353!8m2!3d31.2588132!4d29.9835156!16s%2Fg%2F11cspvgt1t!19sChIJd02vxLDa9RQRU9Ok2TcJCto","lat":31.2588132,"lng":29.9835156,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":250,"duration_min":60},{"name":"سشوار وتصفيف","price":200,"duration_min":45},{"name":"صبغة كاملة","price":950,"duration_min":120},{"name":"هايلايت","price":1100,"duration_min":150},{"name":"بروتين","price":2400,"duration_min":180},{"name":"مكياج سهرة","price":700,"duration_min":75}],"from_price":200,"tags":["حجز فوري"],"phase1":false},{"id":"jimme-beauty-lounge","name":"Jimme beauty lounge","area":"سيدي جابر","address":"beside Ta'ta, Abou Quer, st, Sidi Gaber","phone":"+20 15 08481111","category":"B+","rating":4.7,"reviews":89,"branches":null,"maps_url":"https://www.google.com/maps/place/Jimme+beauty+lounge/data=!4m7!3m6!1s0x14f5c53dc115d3ad:0x413341f59a9ec3f0!8m2!3d31.2252935!4d29.9476161!16s%2Fg%2F11mm96_hsk!19sChIJrdMVwT3F9RQR8MOemvVBM0E","lat":31.2252935,"lng":29.9476161,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":220,"duration_min":60},{"name":"سشوار وتصفيف","price":180,"duration_min":45},{"name":"صبغة كاملة","price":850,"duration_min":120},{"name":"هايلايت","price":950,"duration_min":150},{"name":"بروتين","price":2100,"duration_min":180},{"name":"مكياج سهرة","price":600,"duration_min":75}],"from_price":180,"tags":["حجز فوري"],"phase1":true},{"id":"julia-beauty-lounge","name":"Julia beauty lounge","area":"فلمنج","address":"60 Abd El-Aziz Fahmy","phone":"+20 11 01797552","category":"A","rating":4.6,"reviews":617,"branches":null,"maps_url":"https://www.google.com/maps/place/Julia+beauty+lounge/data=!4m7!3m6!1s0x14f5c55d0de2360b:0x76b9ea71d0bf5f82!8m2!3d31.2362415!4d29.9512196!16s%2Fg%2F11spkf1kp8!19sChIJCzbiDV3F9RQRgl-_0HHquXY","lat":31.2362415,"lng":29.9512196,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":300,"duration_min":60},{"name":"سشوار وتصفيف","price":250,"duration_min":45},{"name":"صبغة كاملة","price":1150,"duration_min":120},{"name":"هايلايت","price":1350,"duration_min":150},{"name":"بروتين","price":2900,"duration_min":180},{"name":"مكياج سهرة","price":900,"duration_min":75}],"from_price":250,"tags":["حجز فوري"],"phase1":true},{"id":"beauty-house-nada-yousry","name":"Beauty House Nada yousry","area":"محطة الرمل","address":"raml station, 15 Saad Zaghloul Square, Al Attarin","phone":"+20 11 22554712","category":"A","rating":4.6,"reviews":168,"branches":null,"maps_url":"https://www.google.com/maps/place/Beauty+House+Nada+yousry/data=!4m7!3m6!1s0x14f5c3fc7fb3a84d:0x1db45cc8e8e90fa!8m2!3d31.2028942!4d29.9022331!16s%2Fg%2F11p9ky0js6!19sChIJTaizf_zD9RQR-pCOjsxF2wE","lat":31.2028942,"lng":29.9022331,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":260,"duration_min":60},{"name":"سشوار وتصفيف","price":210,"duration_min":45},{"name":"صبغة كاملة","price":1000,"duration_min":120},{"name":"هايلايت","price":1150,"duration_min":150},{"name":"بروتين","price":2600,"duration_min":180},{"name":"مكياج سهرة","price":750,"duration_min":75}],"from_price":210,"tags":["حجز فوري"],"phase1":false},{"id":"heaven-valley-beauty-lounge","name":"Heaven Valley Beauty Lounge","area":"سان ستيفانو","address":"9 Ibn Hawql St","phone":"+20 10 30185574","category":"A","rating":4.5,"reviews":153,"branches":null,"maps_url":"https://www.google.com/maps/place/Heaven+Valley+Beauty+Lounge/data=!4m7!3m6!1s0x14f5c589f8c99e5b:0x19dbb306452ceecb!8m2!3d31.2424616!4d29.9670145!16s%2Fg%2F11ptwd425_!19sChIJW57J-InF9RQRy-4sRQaz2xk","lat":31.2424616,"lng":29.9670145,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":280,"duration_min":60},{"name":"سشوار وتصفيف","price":230,"duration_min":45},{"name":"صبغة كاملة","price":1050,"duration_min":120},{"name":"هايلايت","price":1200,"duration_min":150},{"name":"بروتين","price":2700,"duration_min":180},{"name":"مكياج سهرة","price":800,"duration_min":75}],"from_price":230,"tags":["حجز فوري"],"phase1":true},{"id":"glam-studio---kafr-abdu","name":"GLAM STUDIO - Kafr Abdu","area":"كفر عبده","address":"shaker Hassan, 5 Nabeel Shakir Hassan, Sidi Gaber","phone":"+20 3 5433194","category":"A","rating":4.5,"reviews":106,"branches":null,"maps_url":"https://www.google.com/maps/place/GLAM+STUDIO+-+Kafr+Abdu/data=!4m7!3m6!1s0x14f5c5487eff7313:0xeb3054031d5ee7d5!8m2!3d31.2229315!4d29.9574376!16s%2Fg%2F11r8g1xnqz!19sChIJE3P_fkjF9RQR1edeHQNUMOs","lat":31.2229315,"lng":29.9574376,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":220,"duration_min":60},{"name":"سشوار وتصفيف","price":180,"duration_min":45},{"name":"صبغة كاملة","price":850,"duration_min":120},{"name":"هايلايت","price":950,"duration_min":150},{"name":"بروتين","price":2200,"duration_min":180},{"name":"مكياج سهرة","price":600,"duration_min":75}],"from_price":180,"tags":["حجز فوري"],"phase1":true},{"id":"lamies-tiab-salon","name":"Lamies Tiab Salon","area":"سيدي جابر","address":"291 Abou Quer, Sidi Gaber","phone":"+20 3 4287574","category":"B+","rating":4.4,"reviews":91,"branches":null,"maps_url":"https://www.google.com/maps/place/Lamies+Tiab+Salon/data=!4m7!3m6!1s0x14f5c5bce8960547:0x61314ff3b9d09c40!8m2!3d31.2143608!4d29.936634!16s%2Fg%2F11grv0kwfq!19sChIJRwWW6LzF9RQRQJzQufNPMWE","lat":31.2143608,"lng":29.936634,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":200,"duration_min":60},{"name":"سشوار وتصفيف","price":170,"duration_min":45},{"name":"صبغة كاملة","price":800,"duration_min":120},{"name":"هايلايت","price":900,"duration_min":150},{"name":"بروتين","price":2000,"duration_min":180},{"name":"مكياج سهرة","price":550,"duration_min":75}],"from_price":170,"tags":["حجز فوري"],"phase1":true},{"id":"vanity-lounge-egypt","name":"Vanity Lounge Egypt","area":"لوران","address":"33 Shaarawy, Al Agamy Al Bahri, Qesm Ad Dekhilah","phone":"+20 10 07955493","category":"B+","rating":4.3,"reviews":86,"branches":null,"maps_url":"https://www.google.com/maps/place/Vanity+Lounge+Egypt/data=!4m7!3m6!1s0x14f5c5336c6c91a7:0x46ef2eacaaa1db0a!8m2!3d31.2492167!4d29.9721827!16s%2Fg%2F11dxq_msnr!19sChIJp5FsbDPF9RQRCtuhqqwu70Y","lat":31.2492167,"lng":29.9721827,"hours":"يوميًا 11:00 ص – 10:00 م","services":[{"name":"قص وتصفيف","price":200,"duration_min":60},{"name":"سشوار وتصفيف","price":170,"duration_min":45},{"name":"صبغة كاملة","price":800,"duration_min":120},{"name":"هايلايت","price":900,"duration_min":150},{"name":"بروتين","price":2000,"duration_min":180},{"name":"مكياج سهرة","price":550,"duration_min":75}],"from_price":170,"tags":["حجز فوري"],"phase1":false}]};</script>
+<script>window.XS_CONFIG={"supabaseUrl": "", "supabaseKey": ""};</script>
+<script>
+/* X Salon — client booking app */
+(function(){
+'use strict';
+var D = window.XS_DATA || {salons:[]};
+var CFG = window.XS_CONFIG || {};
+var SALONS = D.salons || [];
+var DEF_LAT = 31.2336, DEF_LNG = 29.9495;
+
+var S = {theme:'soft', phone:'', name:'', view:'home', salonId:null, service:null, day:null, time:null,
+         q:'', cat:'all', mapMode:false, bookings:[], last:null, pos:null, notif:true};
+
+/* ---------- storage ---------- */
+function ls(k,v){ try{ if(v===undefined) return localStorage.getItem(k); if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,v);}catch(e){ return null; } }
+function profile(){ try{ return JSON.parse(ls('xs.profile')||'{}'); }catch(e){ return {}; } }
+function saveProfile(p){ ls('xs.profile', JSON.stringify(p)); }
+function localBookings(){ try{ return JSON.parse(ls('xs.bookings')||'[]'); }catch(e){ return []; } }
+function saveLocalBookings(b){ ls('xs.bookings', JSON.stringify(b.slice(0,100))); }
+
+/* ---------- supabase ---------- */
+var SB = {on: !!(CFG.supabaseUrl && CFG.supabaseKey)};
+function sbRpc(fn,args){
+  if(!SB.on) return Promise.reject(new Error('offline'));
+  return fetch(CFG.supabaseUrl.replace(/\/$/,'')+'/rest/v1/rpc/'+fn,{
+    method:'POST',
+    headers:{'apikey':CFG.supabaseKey,'Authorization':'Bearer '+CFG.supabaseKey,'Content-Type':'application/json'},
+    body:JSON.stringify(args||{})
+  }).then(function(r){ if(!r.ok) throw new Error('sb'+r.status); return r.json(); });
+}
+
+/* ---------- utils ---------- */
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+function money(n){ return Number(n||0).toLocaleString('en-US'); }
+function pad(n){ return n<10?'0'+n:''+n; }
+function todayISO(){ var d=new Date(); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+function dayISO(off){ var d=new Date(); d.setDate(d.getDate()+off); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+var AR_DAYS=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+var AR_MON=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+function dayParts(iso){ var p=iso.split('-'); var d=new Date(+p[0],+p[1]-1,+p[2]); return {d:d, wd:AR_DAYS[d.getDay()], day:d.getDate(), mon:AR_MON[d.getMonth()]}; }
+function dayLabel(iso){ var x=dayParts(iso); if(iso===todayISO()) return 'النهاردة'; if(iso===dayISO(1)) return 'بكرة'; return x.wd; }
+function fullDay(iso){ var x=dayParts(iso); return x.wd+' '+x.day+' '+x.mon; }
+function t12(h,m){ var ap=h<12?'ص':'م'; var hh=h%12; if(hh===0) hh=12; return hh+':'+(m<10?'0':'')+m+' '+ap; }
+function initials(name){ var w=String(name||'X').trim().split(/\s+/)[0]; return w.slice(0,1).toUpperCase(); }
+function haversine(a,b,c,d){ var R=6371, dLat=(c-a)*Math.PI/180, dLon=(d-b)*Math.PI/180;
+  var x=Math.sin(dLat/2)*Math.sin(dLat/2)+Math.cos(a*Math.PI/180)*Math.cos(c*Math.PI/180)*Math.sin(dLon/2)*Math.sin(dLon/2);
+  return 2*R*Math.asin(Math.sqrt(x)); }
+function distTo(s){ var o=S.pos||{lat:DEF_LAT,lng:DEF_LNG}; if(s.lat==null) return null; return haversine(o.lat,o.lng,s.lat,s.lng); }
+function hashSeed(str){ var h=2166136261; for(var i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619);} return h>>>0; }
+function rng(seed){ var s=seed>>>0; return function(){ s^=s<<13; s>>>=0; s^=s>>17; s^=s<<5; s>>>=0; return s/4294967296; }; }
+
+/* hours parsing: "يوميًا 11:00 ص – 10:00 م" */
+function hoursRange(s){
+  var t=String(s||'');
+  var re=/(\d{1,2}):(\d{2})\s*(ص|م)?/g, m, out=[];
+  while((m=re.exec(t))){ var h=+m[1], mi=+m[2], ap=m[3]; if(ap==='م'&&h<12) h+=12; if(ap==='ص'&&h===12) h=0; out.push(h*60+mi); }
+  if(out.length<2) return null;
+  var a=out[0], b=out[1];
+  if(b<=a) b+=24*60;
+  return [a,b];
+}
+function isOpen(s){
+  var r=hoursRange(s.hours); if(!r) return {open:true,label:'مفتوح'};
+  var now=new Date(), mins=now.getHours()*60+now.getMinutes();
+  var open = mins>=r[0] && mins<=r[1];
+  if(!open && mins+24*60<=r[1]) open=true;
+  return {open:open, label: open?'مفتوح':'مقفول', close:r[1]};
+}
+function closingLabel(s){
+  var r=hoursRange(s.hours); if(!r) return s.hours||'';
+  var h=Math.floor((r[1]%1440)/60), m=r[1]%60;
+  return 'مفتوح لحد '+t12(h,m);
+}
+function openingLabel(s){
+  var r=hoursRange(s.hours); if(!r) return 'مقفول';
+  var h=Math.floor((r[0]%1440)/60), m=r[0]%60;
+  return 'يفتح '+t12(h,m);
+}
+
+/* ---------- icons ---------- */
+var IC={
+  bell:'<path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/>',
+  back:'<path d="M15 18l-6-6 6-6"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
+  star:'<path d="M12 3l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 18l-5.9 3 1.2-6.5L2.5 9.9 9.1 9z"/>',
+  pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7A2 2 0 0 1 22 16.9z"/>',
+  home:'<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>',
+  cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5S20 17 20 21"/>',
+  check:'<path d="M4 12.5l5.5 5.5L20 6.5"/>',
+  chev:'<path d="M9 6l6 6-6 6"/>',
+  heart:'<path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21l8.8-8.3a5 5 0 0 0 0-7.1z"/>',
+  map:'<path d="M9 4 3 6.5v14L9 18l6 2.5 6-2.5v-14L15 6.5 9 4z"/><path d="M9 4v14M15 6.5v14"/>',
+  list:'<path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>',
+  download:'<path d="M12 3v12"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4 20h16"/>',
+  shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.4v.6"/><path d="M12 17h.01"/>'
+};
+function svg(n,cls){ return '<svg viewBox="0 0 24 24" class="'+(cls||'')+'" aria-hidden="true">'+IC[n]+'</svg>'; }
+
+/* ---------- theme ---------- */
+function applyTheme(){
+  document.documentElement.setAttribute('data-theme', S.theme==='night'?'night':'soft');
+  var m=document.querySelector('meta[name="theme-color"]');
+  if(m) m.setAttribute('content', S.theme==='night'?'#0B0B10':'#FFF5F0');
+}
+function setTheme(t){
+  S.theme = (t==='night')?'night':'soft';
+  var p=profile(); p.theme=S.theme; if(S.phone) p.phone=S.phone; saveProfile(p);
+  applyTheme(); render();
+  if(SB.on && S.phone){ sbRpc('xs_set_profile',{p_phone:S.phone,p_name:S.name||null,p_theme:S.theme}).catch(function(){}); }
+}
+
+/* ---------- routing ---------- */
+function parseHash(){
+  var h=(location.hash||'#/').replace(/^#\/?/,'');
+  var parts=h.split('/').filter(Boolean);
+  if(!parts.length) return {view:'home'};
+  if(parts[0]==='salon') return {view:'salon', salonId:parts[1]};
+  if(parts[0]==='done') return {view:'done', code:parts[1]};
+  if(parts[0]==='bookings') return {view:'bookings'};
+  if(parts[0]==='account') return {view:'account'};
+  if(parts[0]==='map') return {view:'home', mapMode:true};
+  return {view:'home'};
+}
+function go(h){ if(location.hash===h){ route(); } else { location.hash=h; } }
+function route(){
+  var r=parseHash();
+  S.view=r.view;
+  if(r.salonId) S.salonId=r.salonId;
+  if(r.code) S.lastCode=r.code;
+  if(r.mapMode!==undefined) S.mapMode=r.mapMode;
+  if(S.view==='salon' && S.salonId!==r.salonId){ S.service=null; S.time=null; }
+  if(S.view==='salon' && S.salonId===r.salonId && !S.service){ /* keep */ }
+  render(); window.scrollTo(0,0);
+}
+
+/* ---------- booking ---------- */
+function bookingCode(){ return 'MX-'+Math.floor(10000+Math.random()*90000); }
+function myBookings(){
+  var local=localBookings().filter(function(b){ return !S.phone || b.phone===S.phone || !b.phone; });
+  return local;
+}
+function createBooking(payload){
+  var row={code:bookingCode(), salon_id:payload.salon_id, salon_name:payload.salon_name, service_name:payload.service_name,
+           price:payload.price, booking_date:payload.booking_date, booking_time:payload.booking_time,
+           customer_name:payload.customer_name, phone:payload.phone, status:'confirmed', created_at:new Date().toISOString()};
+  var list=localBookings(); list.unshift(row); saveLocalBookings(list);
+  if(SB.on){
+    sbRpc('xs_create_booking',{p:payload}).then(function(res){
+      var r2=Array.isArray(res)?res[0]:res;
+      if(r2&&r2.code){ var l2=localBookings(); for(var i=0;i<l2.length;i++){ if(l2[i].code===row.code){ l2[i].code=r2.code; l2[i].id=r2.id; } } saveLocalBookings(l2); if(S.lastCode===row.code) S.lastCode=r2.code; }
+    }).catch(function(e){ console.warn('booking sync failed', e && e.message); });
+  }
+  return row;
+}
+function cancelBooking(code){
+  var list=localBookings(); for(var i=0;i<list.length;i++){ if(list[i].code===code) list[i].status='cancelled'; } saveLocalBookings(list);
+  if(SB.on) sbRpc('xs_cancel_booking',{p_code:code,p_phone:S.phone}).catch(function(){});
+}
+
+/* ---------- slots ---------- */
+function slotsFor(salon, iso){
+  var r=hoursRange(salon.hours)||[11*60,22*60];
+  var rand=rng(hashSeed(salon.id+iso));
+  var out=[], step=45;
+  var now=new Date(), isToday=(iso===todayISO());
+  for(var t=r[0]; t+step<=r[1]; t+=step){
+    var h=Math.floor((t%1440)/60), m=t%60;
+    var taken = rand()<0.34;
+    var past = isToday && (h*60+m) <= (now.getHours()*60+now.getMinutes()+30);
+    out.push({t:t,label:t12(h,m),free:!taken&&!past});
+  }
+  return out;
+}
+
+/* ---------- views ---------- */
+function topbar(title, sub, right){
+  return '<div class="topbar"><div>'+
+    (title? '<div class="tb-title">'+esc(title)+'</div>':'<div class="logo"><i>X</i> X Salon</div>')+
+    (sub? '<div class="tb-sub">'+esc(sub)+'</div>':'')+
+    '</div>'+(right||'')+'</div>';
+}
+function bellBtn(){ return '<button class="icon-btn" data-act="bell" aria-label="الإشعارات">'+svg('bell')+'</button>'; }
+
+function viewHome(){
+  var cats=[['all','الكل'],['قص','قص'],['صبغة','صبغة'],['سشوار','سشوار'],['بروتين','بروتين'],['مكياج','مكياج'],['هايلايت','هايلايت']];
+  var q=S.q.trim();
+  var list=SALONS.filter(function(s){
+    if(S.cat!=='all'){
+      var has=(s.services||[]).some(function(v){ return v.name.indexOf(S.cat)>=0; });
+      if(!has) return false;
+    }
+    if(q){ var hay=(s.name+' '+s.area+' '+(s.address||'')+' '+(s.services||[]).map(function(v){return v.name;}).join(' ')).toLowerCase();
+      if(hay.indexOf(q.toLowerCase())<0) return false; }
+    return true;
+  }).map(function(s){ s._d=distTo(s); return s; }).sort(function(a,b){ return (a._d==null?99:a._d)-(b._d==null?99:b._d); });
+
+  var h = topbar('', null, bellBtn());
+  h += '<div class="screen">';
+  h += '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px">'+
+       '<div><div style="font-size:22px;font-weight:800;letter-spacing:-.4px">'+(S.name?('أهلاً '+esc(S.name.split(' ')[0])):'أهلاً بيكي')+'</div>'+
+       '<div class="tb-sub">إسكندرية · '+SALONS.length+' صالون</div></div>'+
+       '<button class="icon-btn" data-act="toggle-map" aria-label="الخريطة">'+svg(S.mapMode?'list':'map')+'</button></div>';
+  h += '<div class="searchbar">'+svg('search')+'<input id="q" type="search" placeholder="دوري على صالون أو خدمة" value="'+esc(S.q)+'"></div>';
+  h += '<div class="chips">'+cats.map(function(c){
+        return '<button class="chip" data-act="cat" data-v="'+c[0]+'" aria-pressed="'+(S.cat===c[0])+'">'+c[1]+'</button>';
+      }).join('')+'</div>';
+
+  if(S.mapMode){
+    h += '<div id="map"></div><div class="map-note">دوسي على أي دبوس تشوفي الصالون وتفتحي صفحته.</div>';
+  }
+  h += '<div class="sec-title"><h2>'+(q?'نتايج البحث':'صالونات قريبة منك')+'</h2><span>'+list.length+' صالون</span></div>';
+  if(!list.length){ h += '<div class="empty">'+svg('search')+'<div>مفيش صالون بالاسم ده. جرّبي كلمة تانية.</div></div>'; }
+  list.forEach(function(s){ h += salonCard(s); });
+  h += '</div>';
+  h += tabbar('home');
+  return h;
+}
+function salonCard(s){
+  var o=isOpen(s);
+  var d=s._d!=null?s._d:distTo(s);
+  return '<div class="salon-card" data-act="open" data-id="'+esc(s.id)+'">'+
+    '<div class="thumb"><span>'+esc(initials(s.name))+'</span></div>'+
+    '<div class="sc-main">'+
+      '<div class="sc-name">'+esc(s.name)+' <span class="badge">'+esc(s.category==='A'?'A':'B+')+'</span></div>'+
+      '<div class="sc-meta">'+esc(s.area)+(d!=null?(' · '+d.toFixed(1)+' كم'):'')+' · <span class="stars">★</span> '+Number(s.rating).toFixed(1)+' <span style="opacity:.7">('+s.reviews+')</span></div>'+
+      '<div class="sc-bottom"><div class="price">يبدأ من '+money(s.from_price)+' <small>ج.م</small></div>'+
+      '<span class="badge '+(o.open?'live':'')+'">'+(o.open?closingLabel(s):openingLabel(s))+'</span></div>'+
+    '</div></div>';
+}
+
+function viewSalon(){
+  var s=SALONS.filter(function(x){return x.id===S.salonId;})[0];
+  if(!s) return topbar('الصالون')+'<div class="screen"><div class="empty">الصالون مش موجود.</div></div>';
+  var o=isOpen(s);
+  var svc = S.service!=null ? s.services[S.service] : null;
+  var h = '<div class="screen" style="padding-top:6px">';
+  h += '<div style="display:flex;justify-content:space-between;margin-bottom:10px">'+
+       '<button class="icon-btn" data-act="back">'+svg('back')+'</button>'+
+       '<button class="icon-btn" data-act="fav" aria-label="حفظ">'+svg('heart')+'</button></div>';
+  h += '<div class="hero"><div class="mono">'+esc(initials(s.name))+'</div>'+
+       '<div class="live-dot">'+esc(o.open?closingLabel(s):openingLabel(s))+'</div></div>';
+  h += '<div class="detail-head"><h1>'+esc(s.name)+'</h1>'+
+       '<div class="sc-meta" style="margin-top:6px">'+esc(s.area)+' · '+esc(s.address||'')+'</div>'+
+       '<div style="display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap">'+
+         '<span class="badge">'+esc(s.category==='A'?'كلاس A':'كلاس B+')+'</span>'+
+         '<span class="badge live">حجز فوري</span>'+
+         '<span class="stars">★★★★★</span><span class="tiny muted">'+Number(s.rating).toFixed(1)+' ('+s.reviews+' تقييم)</span>'+
+       '</div>'+
+       '<div class="row"><span class="lbl">'+svg('clock')+' مواعيد العمل</span><span class="val">'+esc(s.hours||'يوميًا 11:00 ص – 10:00 م')+'</span></div>'+
+       '<div class="row"><span class="lbl">'+svg('pin')+' العنوان</span><span class="val">'+esc(s.address||s.area)+'</span></div>'+
+       '<div class="row"><span class="lbl">'+svg('phone')+' التليفون</span><a class="val" href="tel:'+esc(String(s.phone).replace(/\s/g,''))+'" style="color:inherit;text-decoration:none">'+esc(s.phone)+'</a></div>'+
+       (s.maps_url?'<div class="row"><span class="lbl">'+svg('map')+' الخريطة</span><a class="val" target="_blank" rel="noopener" href="'+esc(s.maps_url)+'" style="color:var(--accent);text-decoration:none">افتحي في جوجل ماب</a></div>':'')+
+       '</div>';
+  h += '<div class="sec-title"><h2>الخدمات والأسعار</h2><span>اختاري الخدمة</span></div>';
+  s.services.forEach(function(v,i){
+    h += '<div class="svc" role="button" data-act="svc" data-i="'+i+'" aria-pressed="'+(S.service===i)+'">'+
+         '<div><div class="n">'+esc(v.name)+'</div><div class="d">'+v.duration_min+' دقيقة</div></div>'+
+         '<div class="p">'+money(v.price)+' ج</div></div>';
+  });
+  h += '<div class="sec-title"><h2>المواعيد المتاحة</h2><span>'+esc(fullDay(S.day||todayISO()))+'</span></div>';
+  h += '<div class="days">';
+  for(var i=0;i<7;i++){ var iso=dayISO(i), p=dayParts(iso);
+    h += '<button class="day" data-act="day" data-v="'+iso+'" aria-pressed="'+((S.day||todayISO())===iso)+'"><b>'+p.day+'</b><span>'+dayLabel(iso)+'</span></button>';
+  }
+  h += '</div><div class="times">';
+  slotsFor(s, S.day||todayISO()).forEach(function(sl){
+    h += '<button class="time" data-act="time" data-v="'+sl.label+'" '+(sl.free?'':'disabled')+' aria-pressed="'+(S.time===sl.label)+'">'+sl.label+'</button>';
+  });
+  h += '</div></div>';
+  var price = svc? svc.price : s.from_price;
+  h += '<div class="bottom-bar"><div class="inner">'+
+       '<div class="bb-price"><small>'+(svc?esc(svc.name):'يبدأ من')+'</small><b>'+money(price)+' ج</b></div>'+
+       '<button class="btn btn-primary" data-act="book">'+(S.time?'احجزي '+esc(S.time):'اختاري ميعاد')+'</button>'+
+       '</div></div>';
+  return h;
+}
+
+function viewDone(){
+  var code=S.lastCode||'MX-48213';
+  var b=localBookings().filter(function(x){return x.code===code;})[0];
+  var h = '<div class="screen">';
+  h += '<div class="check-wrap"><div class="check">'+svg('check')+'</div></div>';
+  h += '<div style="text-align:center"><h1 style="margin:6px 0 4px;font-size:21px">تم الحجز</h1>'+
+       '<div class="tiny muted">'+(b&&b.phone?('هنبعتلك رسالة تأكيد على '+esc(b.phone)):'احفظي رقم الحجز ده، وهتلاقيه في «حجوزاتي»')+'</div></div>';
+  h += '<div class="code-box"><small>رقم الحجز</small><b>'+esc(code)+'</b></div>';
+  if(b){
+    h += '<div class="card">'+
+      '<div class="row"><span class="lbl">الصالون</span><span class="val">'+esc(b.salon_name)+'</span></div>'+
+      '<div class="row"><span class="lbl">الخدمة</span><span class="val">'+esc(b.service_name)+'</span></div>'+
+      '<div class="row"><span class="lbl">الميعاد</span><span class="val">'+esc(fullDay(b.booking_date))+' · '+esc(b.booking_time)+'</span></div>'+
+      '<div class="row"><span class="lbl">السعر</span><span class="val">'+money(b.price)+' ج.م</span></div>'+
+      '<div class="row"><span class="lbl">الدفع</span><span class="val">كاش في الصالون</span></div>'+
+      '</div>';
+  }
+  h += '<div style="display:grid;gap:10px;margin-top:16px">'+
+       '<button class="btn btn-primary" data-act="ics" data-code="'+esc(code)+'">أضيفي للكالندر</button>'+
+       '<button class="btn btn-ghost danger" data-act="cancel" data-code="'+esc(code)+'">إلغاء الحجز</button>'+
+       '<button class="btn btn-ghost" data-act="home">رجوع للرئيسية</button>'+
+       '</div>';
+  h += '</div>';
+  return h;
+}
+
+function viewBookings(){
+  var list=myBookings();
+  var h = topbar('حجوزاتي', list.length+' حجز', bellBtn());
+  h += '<div class="screen">';
+  if(!list.length){
+    h += '<div class="empty">'+svg('cal')+'<div>مفيش حجوزات لسه.<br>اختاري صالون وابدأي.</div>'+
+         '<div style="margin-top:16px"><button class="btn btn-primary" data-act="home">شوفي الصالونات</button></div></div>';
+  }
+  list.forEach(function(b){
+    var cancelled=b.status==='cancelled';
+    h += '<div class="bk"><div class="bk-top"><div><div style="font-weight:800;font-size:15px">'+esc(b.salon_name)+'</div>'+
+      '<div class="tiny muted" style="margin-top:3px">'+esc(b.service_name)+'</div></div>'+
+      '<div style="text-align:left"><div class="bk-code">'+esc(b.code)+'</div>'+
+      '<div class="badge '+(cancelled?'':'live')+'" style="margin-top:6px">'+(cancelled?'ملغي':'مؤكد')+'</div></div></div>'+
+      '<div class="bk-meta"><span>'+svg('cal','')+''+esc(fullDay(b.booking_date))+'</span><span>'+esc(b.booking_time)+'</span><span><b>'+money(b.price)+' ج</b></span></div>'+
+      (cancelled?'':'<div style="margin-top:12px"><button class="btn btn-ghost danger" data-act="cancel" data-code="'+esc(b.code)+'" style="padding:11px">إلغاء الحجز</button></div>')+
+      '</div>';
+  });
+  h += '</div>'+tabbar('bookings');
+  return h;
+}
+
+function viewAccount(){
+  var count=myBookings().filter(function(b){return b.status!=='cancelled';}).length;
+  var h = topbar('حسابي', null, bellBtn());
+  h += '<div class="screen">';
+  h += '<div class="card"><div class="profile">'+
+       '<div class="avatar">'+esc(initials(S.name||'X'))+'</div>'+
+       '<div style="flex:1"><div class="pf-name">'+esc(S.name||'زائرة')+'</div>'+
+       '<div class="pf-sub">'+esc(S.phone||'من غير تسجيل دخول · كل حاجة متاحة')+'</div></div>'+
+       '<div class="pill">'+count+' حجز</div></div>'+
+       (S.phone?'':'<div style="margin-top:14px"><button class="btn btn-ghost" data-act="auth" style="padding:12px">اسمك ورقمك (اختياري)</button></div>')+
+       '</div>';
+  h += '<div class="card" style="margin-top:12px">'+
+       '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">'+
+       '<div style="font-weight:700;font-size:14px">الثيم</div>'+svg('help','')+'</div>'+
+       '<div class="seg"><button data-act="theme" data-v="night" aria-pressed="'+(S.theme==='night')+'">ليل</button>'+
+       '<button data-act="theme" data-v="soft" aria-pressed="'+(S.theme==='soft')+'">وردي ناعم</button></div>'+
+       '<div class="tiny muted" style="margin-top:10px;line-height:1.6">بيتحفظ على جهازك، وبيتغيّر على طول من غير ما تفتحي التطبيق.</div>'+
+       '</div>';
+  h += '<div class="card" style="margin-top:12px;padding:6px 16px">';
+  h += acctRow('cal','حجوزاتي',count+' حجز','bookings');
+  h += acctRow('bell','الإشعارات','',null,true);
+  h += acctRow('globe','اللغة','العربية',null);
+  h += acctRow('pin','الموقع','إسكندرية',null);
+  h += '<div class="row" data-act="apk" style="cursor:pointer"><span class="lbl" style="color:var(--text);font-size:14px;font-weight:600">'+svg('download')+' نزّلي التطبيق (APK)</span><span class="val muted" style="display:flex;align-items:center;gap:6px">'+svg('chev')+'</span></div>';
+  h += acctRow('help','المساعدة والدعم','',null);
+  h += '</div>';
+  h += '<div class="tiny muted" style="text-align:center;padding:18px 0 6px">X Salon · نسخة 1.0</div>';
+  h += '</div>'+tabbar('account');
+  return h;
+}
+function acctRow(ic,label,val,goView,toggle){
+  return '<div class="row" '+(goView?'data-act="nav" data-v="'+goView+'" style="cursor:pointer"':'')+'>'+
+    '<span class="lbl" style="color:var(--text);font-size:14px;font-weight:600">'+svg(ic)+' '+esc(label)+'</span>'+
+    (toggle? '<button class="toggle" role="switch" aria-checked="'+S.notif+'" data-act="notif"></button>' :
+     '<span class="val muted" style="display:flex;align-items:center;gap:6px">'+(val?esc(val):'')+svg('chev')+'</span>')+
+    '</div>';
+}
+function tabbar(active){
+  var t=[['bookings','حجوزاتي','cal'],['home','الرئيسية','home'],['account','حسابي','user']];
+  return '<div class="tabbar"><div class="inner">'+t.map(function(x){
+    return '<button class="tab" data-act="nav" data-v="'+x[0]+'" aria-current="'+(active===x[0]?'page':'false')+'">'+svg(x[2])+'<span>'+x[1]+'</span></button>';
+  }).join('')+'</div></div>';
+}
+
+/* ---------- render ---------- */
+function render(){
+  var app=document.getElementById('app');
+  var html='';
+  if(S.view==='salon') html=viewSalon();
+  else if(S.view==='done') html=viewDone();
+  else if(S.view==='bookings') html=viewBookings();
+  else if(S.view==='account') html=viewAccount();
+  else html=viewHome();
+  app.innerHTML='<div class="wrap'+(S.view==='salon'?' has-bottombar':'')+'">'+html+'</div>';
+  applyTheme();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(e){ S.q=e.target.value; var pos=e.target.selectionStart; render(); var n=document.getElementById('q'); if(n){ n.focus(); try{ n.setSelectionRange(pos,pos);}catch(err){} } }); }
+  if(S.mapMode && S.view==='home') initMap();
+}
+function initMap(){
+  var el=document.getElementById('map'); if(!el) return;
+  if(!window.L){ el.innerHTML='<div class="empty">الخريطة محتاجة إنترنت.</div>'; return; }
+  var o=S.pos||{lat:DEF_LAT,lng:DEF_LNG};
+  var map=L.map(el,{zoomControl:true,attributionControl:false}).setView([o.lat,o.lng],13);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19}).addTo(map);
+  var me=L.circleMarker([o.lat,o.lng],{radius:8,color:'#4CC38A',fillColor:'#4CC38A',fillOpacity:.9,weight:2}).addTo(map);
+  me.bindPopup('إنتي هنا');
+  SALONS.forEach(function(s){
+    if(s.lat==null) return;
+    var m=L.circleMarker([s.lat,s.lng],{radius:9,color:'#B7A6FF',fillColor:'#B7A6FF',fillOpacity:.95,weight:2}).addTo(map);
+    m.bindPopup('<div style="font-family:Cairo,sans-serif;direction:rtl;min-width:150px"><b>'+esc(s.name)+'</b><br><span style="font-size:11px;color:#777">'+esc(s.area)+' · يبدأ من '+money(s.from_price)+' ج</span><br><a href="#/salon/'+esc(s.id)+'" style="font-size:12px">افتحي الصالون</a></div>');
+  });
+}
+
+/* ---------- auth sheet ---------- */
+function openAuth(){
+  var b=document.createElement('div'); b.className='sheet-bg'; b.id='sheet';
+  b.innerHTML='<div class="sheet"><h3>بياناتك</h3><p>اختياري: لو كتبتي اسمك ورقمك، نحفظ حجوزاتك ونقدر نبلّغك. من غيرها التطبيق شغال عادي.</p>'+
+    '<div class="field"><label>الاسم</label><input id="f-name" placeholder="مثال: نيرة مصطفى" value="'+esc(S.name)+'"></div>'+
+    '<div class="field"><label>الموبايل</label><input id="f-phone" type="tel" inputmode="numeric" placeholder="01xxxxxxxxx" value="'+esc(S.phone)+'"></div>'+
+    '<div style="display:grid;gap:10px;margin-top:16px"><button class="btn btn-primary" data-act="auth-save">حفظ</button>'+
+    '<button class="btn btn-ghost" data-act="auth-close">إلغاء</button></div></div>';
+  document.body.appendChild(b);
+}
+function saveAuth(){
+  var n=(document.getElementById('f-name')||{}).value||'';
+  var p=(document.getElementById('f-phone')||{}).value||'';
+  n=n.trim(); p=p.replace(/\s/g,'');
+  if(n.length<2){ toast('اكتبي اسمك'); return; }
+  if(!p){ S.name=n; S.phone=''; var pr0=profile(); pr0.name=n; pr0.theme=S.theme; saveProfile(pr0); closeSheet(); render(); toast('اتحفظ'); return; }
+  if(p && !/^01\d{9}$/.test(p)){ toast('رقم الموبايل لازم يكون 11 رقم ويبدأ بـ 01'); return; }
+  S.name=n; S.phone=p;
+  var pr=profile(); pr.name=n; pr.phone=p; pr.theme=S.theme; saveProfile(pr);
+  closeSheet(); render();
+  if(SB.on){ sbRpc('xs_get_profile',{p_phone:p}).then(function(r){
+      var row=Array.isArray(r)?r[0]:r;
+      if(row&&row.theme&&row.theme!==S.theme){ S.theme=row.theme; applyTheme(); render(); }
+    }).catch(function(){}); }
+  toast('أهلاً '+n.split(' ')[0]);
+}
+function closeSheet(){ var s=document.getElementById('sheet'); if(s) s.remove(); }
+
+/* ---------- toast ---------- */
+var toastT=null;
+function toast(msg){
+  var t=document.getElementById('toast');
+  if(!t){ t=document.createElement('div'); t.id='toast'; t.className='toast'; document.body.appendChild(t); }
+  t.textContent=msg; t.classList.add('show');
+  clearTimeout(toastT); toastT=setTimeout(function(){ t.classList.remove('show'); },2400);
+}
+
+/* ---------- ics ---------- */
+function addToCalendar(code){
+  var b=localBookings().filter(function(x){return x.code===code;})[0]; if(!b){ toast('مش لاقية الحجز'); return; }
+  var p=b.booking_date.split('-'); var tp=b.booking_time.replace(/\s/g,'').split(':');
+  var hh=+tp[0], mm=+tp[1], ap=b.booking_time.indexOf('م')>=0?'pm':'am';
+  if(ap==='pm'&&hh<12) hh+=12; if(ap==='am'&&hh===12) hh=0;
+  var start=new Date(+p[0],+p[1]-1,+p[2],hh,mm); var end=new Date(start.getTime()+90*60000);
+  function f(d){ return d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'T'+pad(d.getHours())+pad(d.getMinutes())+'00'; }
+  var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//X Salon//AR//EN','BEGIN:VEVENT',
+    'UID:'+code+'@xsalon','DTSTAMP:'+f(new Date()),
+    'DTSTART:'+f(start),'DTEND:'+f(end),
+    'SUMMARY:'+b.service_name+' - '+b.salon_name,
+    'DESCRIPTION:رقم الحجز '+code,'LOCATION:'+b.salon_name,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  var blob=new Blob([ics],{type:'text/calendar;charset=utf-8'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='x-salon-'+code+'.ics';
+  document.body.appendChild(a); a.click(); a.remove(); toast('اتضاف للكالندر');
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-act]'); if(!el) return;
+  var act=el.getAttribute('data-act');
+  if(act==='nav'){ var v=el.getAttribute('data-v'); go(v==='home'?'#/':'#/'+v); }
+  else if(act==='open'){ S.service=null; S.time=null; S.day=todayISO(); go('#/salon/'+el.getAttribute('data-id')); }
+  else if(act==='back'){ history.back(); }
+  else if(act==='home'){ go('#/'); }
+  else if(act==='cat'){ S.cat=el.getAttribute('data-v'); render(); }
+  else if(act==='toggle-map'){ S.mapMode=!S.mapMode; render(); }
+  else if(act==='svc'){ var i=+el.getAttribute('data-i'); S.service=(S.service===i?null:i); render(); }
+  else if(act==='day'){ S.day=el.getAttribute('data-v'); S.time=null; render(); }
+  else if(act==='time'){ S.time=el.getAttribute('data-v'); render(); }
+  else if(act==='book'){
+    var s=SALONS.filter(function(x){return x.id===S.salonId;})[0]; if(!s) return;
+    if(S.service==null){ toast('اختاري الخدمة الأول'); return; }
+    if(!S.time){ toast('اختاري الميعاد'); return; }
+    var v=s.services[S.service];
+    var row=createBooking({salon_id:s.id,salon_name:s.name,service_name:v.name,price:v.price,
+      booking_date:S.day||todayISO(),booking_time:S.time,customer_name:S.name||'زائرة',phone:S.phone||''});
+    S.lastCode=row.code; go('#/done/'+row.code);
+  }
+  else if(act==='cancel'){ var c=el.getAttribute('data-code'); if(confirm('تأكيد إلغاء الحجز '+c+'؟')){ cancelBooking(c); toast('اتلغى الحجز'); go('#/bookings'); } }
+  else if(act==='ics'){ addToCalendar(el.getAttribute('data-code')); }
+  else if(act==='theme'){ setTheme(el.getAttribute('data-v')); }
+  else if(act==='auth'){ openAuth(); }
+  else if(act==='auth-save'){ saveAuth(); }
+  else if(act==='auth-close'){ closeSheet(); }
+  else if(act==='notif'){ S.notif=!S.notif; render(); }
+  else if(act==='bell'){ toast(S.notif?'مفيش إشعارات جديدة':'الإشعارات مقفولة'); }
+  else if(act==='fav'){ toast('اتحفظ في المفضلة'); }
+  else if(act==='apk'){ var a=document.createElement('a'); a.href='apk/salon.apk'; a.download='salon.apk'; document.body.appendChild(a); a.click(); a.remove(); toast('بننزّل الـAPK'); }
+});
+
+/* ---------- boot ---------- */
+function boot(){
+  var pr=profile();
+  S.name=pr.name||''; S.phone=pr.phone||'';
+  var qs=new URLSearchParams(location.search||'');
+  S.theme=qs.get('theme')||pr.theme||'soft';
+  S.day=todayISO();
+  applyTheme();
+  if(navigator.geolocation){
+    navigator.geolocation.getCurrentPosition(function(p){ S.pos={lat:p.coords.latitude,lng:p.coords.longitude}; if(S.view==='home') render(); },function(){},{timeout:6000,maximumAge:600000});
+  }
+  window.addEventListener('hashchange',route);
+  route();
+  if(SB.on && S.phone){ sbRpc('xs_my_bookings',{p_phone:S.phone}).then(function(rows){
+      if(Array.isArray(rows)&&rows.length){
+        var local=localBookings();
+        rows.forEach(function(r){ if(!local.some(function(l){return l.code===r.code;})) local.push(r); });
+        saveLocalBookings(local); render();
+      }
+    }).catch(function(){}); }
+}
+document.addEventListener('DOMContentLoaded',boot);
+window.XS={state:S};
+})();
+
+</script>
+</body>
+</html>
