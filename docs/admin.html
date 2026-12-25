@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="soft">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFF5F0">
+<title>Xbeauty · الباك أوفيس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF5F0;--bg2:#FDEDE6;--card:#FFFFFF;--card2:#FFF9F6;--line:#F5E4DA;--text:#3A2A24;--muted:#9E857A;--accent:#ED7A5A;--grad:linear-gradient(100deg,#ED7A5A 0%,#F6A98C 100%);--on-accent:#fff;--ok:#2F8A67;--okbg:#E9F6EF;--warn:#B4762A;--warnbg:#FCF1E0;--r:20px;--shadow:0 14px 30px rgba(205,150,130,.16)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text)}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(120% 60% at 50% -10%,var(--bg2),transparent 70%);pointer-events:none;z-index:0}
+.wrap{max-width:880px;margin:0 auto;padding:18px 16px 60px;position:relative;z-index:1}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.brand{display:flex;align-items:center;gap:9px;font-family:'Outfit',sans-serif;font-weight:800;font-size:17px}
+.brand i{width:28px;height:28px;border-radius:9px;background:var(--grad);display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff}
+.brand small{display:block;font-family:'Cairo',sans-serif;font-weight:600;font-size:11px;color:var(--muted);letter-spacing:0}
+.btn{border:0;border-radius:14px;padding:13px 18px;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;transition:transform .12s}
+.btn:active{transform:scale(.985)}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 22px rgba(237,122,90,.24)}
+.btn-ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.btn-sm{padding:8px 12px;font-size:12.5px;border-radius:11px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px}
+.lock{max-width:380px;margin:8vh auto 0;text-align:center}
+.lock h1{font-size:20px;margin:14px 0 4px}
+.lock p{color:var(--muted);font-size:13px;margin:0 0 18px;line-height:1.7}
+.lock input{width:100%;border:1px solid var(--line);background:var(--card2);border-radius:14px;padding:14px;font-family:inherit;font-size:15px;text-align:center;outline:0;letter-spacing:1px;direction:ltr}
+.lock input:focus{border-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:9px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.stat b{display:block;font-family:'Outfit',sans-serif;font-size:26px;line-height:1.1;letter-spacing:-.5px}
+.stat span{font-size:11.5px;color:var(--muted)}
+.tabs{display:flex;gap:6px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:14px}
+.tabs button{flex:1;border:0;background:transparent;color:var(--muted);font-family:inherit;font-size:13px;font-weight:700;padding:11px;border-radius:11px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--grad);color:#fff}
+.row{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 14px;margin-bottom:10px}
+.row-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.row-name{font-weight:800;font-size:14.5px}
+.row-sub{font-size:12px;color:var(--muted);margin-top:3px}
+.row-meta{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--muted);margin-top:9px}
+.row-meta b{color:var(--text)}
+.code{font-family:'Outfit',sans-serif;font-weight:800;font-size:12.5px;color:var(--accent)}
+.badge{font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--okbg);color:var(--ok);white-space:nowrap}
+.badge.off{background:#F3ECEA;color:#8B7C74}
+.badge.warn{background:var(--warnbg);color:var(--warn)}
+.acts{display:flex;gap:8px;margin-top:11px;flex-wrap:wrap}
+.stars{color:#F3B33D;font-size:13px;letter-spacing:1px}
+.body-txt{font-size:13px;line-height:1.8;margin-top:8px;white-space:pre-wrap}
+.empty{text-align:center;color:var(--muted);font-size:13px;padding:34px 10px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:#3A2A24;color:#fff;padding:11px 18px;border-radius:12px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:all .22s;z-index:50}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.phone{direction:ltr;unicode-bidi:isolate}
+@media(max-width:520px){.stats{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div class="toast" id="toast"></div>
+<script>window.XS_CONFIG={"supabaseUrl": "https://lfljyrpwviedlvimmnsa.supabase.co", "supabaseKey": "sb_publishable_7DJJy4nq8sU7NGMEWcEN-g_NjwsJjTO"};</script>
+<script src="xbeauty-data.js"></script>
+<script>
+(function(){
+'use strict';
+var CFG=window.XS_CONFIG||{supabaseUrl:'',supabaseKey:''};
+var SALONS=(window.XS_DATA||{salons:[]}).salons||[];
+var PASS=localStorage.getItem('xb.admin')||'';
+var S={tab:'bookings',stats:null,bookings:null,reviews:null,loading:false};
+var app=document.getElementById('app');
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function money(n){return Number(n||0).toLocaleString('en-US');}
+function salonName(id){var s=SALONS.filter(function(x){return x.id===id;})[0];return s?s.name:id;}
+function d(iso){ if(!iso) return ''; var t=new Date(iso); if(isNaN(t.getTime())) return iso;
+  var p=function(n){return n<10?'0'+n:''+n;}; return p(t.getDate())+'/'+p(t.getMonth()+1)+'/'+t.getFullYear()+' · '+p(t.getHours())+':'+p(t.getMinutes()); }
+function stars(n){var o='';for(var i=1;i<=5;i++)o+=(i<=n?'★':'☆');return o;}
+function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(function(){t.classList.remove('show');},2200);}
+function rpc(op,arg){
+  if(!CFG.supabaseUrl) return Promise.reject(new Error('no config'));
+  return fetch(CFG.supabaseUrl.replace(/\/$/,'')+'/rest/v1/rpc/xs_admin',{
+    method:'POST',headers:{'apikey':CFG.supabaseKey,'Content-Type':'application/json'},
+    body:JSON.stringify({p_pass:PASS,p_op:op,p_arg:arg||{}})
+  }).then(function(r){ if(!r.ok) throw new Error('http'+r.status); return r.json(); });
+}
+
+function lockView(msg){
+  app.innerHTML='<div class="card lock"><div class="brand" style="justify-content:center"><i>X</i>Xbeauty<small>الباك أوفيس</small></div>'+
+    '<h1>دخول الإدارة</h1><p>اكتبي كود الدخول بتاع الباك أوفيس.</p>'+
+    '<input id="pass" type="password" placeholder="••••••" autocomplete="current-password">'+
+    '<div style="margin-top:12px"><button class="btn btn-primary" style="width:100%" data-act="login">دخول</button></div>'+
+    (msg?'<p style="color:#E4695E;margin-top:12px">'+esc(msg)+'</p>':'')+'</div>';
+  var i=document.getElementById('pass'); if(i) i.focus();
+}
+
+function statsView(){
+  var s=S.stats||{};
+  return '<div class="stats">'+
+    '<div class="stat"><b>'+num(s.bookings_today)+'</b><span>حجوزات النهاردة</span></div>'+
+    '<div class="stat"><b>'+num(s.bookings_confirmed)+'</b><span>حجوزات مؤكدة</span></div>'+
+    '<div class="stat"><b>'+num(s.bookings_total)+'</b><span>إجمالي الحجوزات</span></div>'+
+    '<div class="stat"><b>'+num(s.reviews_total)+'</b><span>تقييمات</span></div>'+
+    '<div class="stat"><b>'+(s.avg_rating!=null?Number(s.avg_rating).toFixed(1):'—')+'</b><span>متوسط التقييم</span></div>'+
+    '</div>';
+}
+function num(v){return v==null?'—':String(v);}
+
+function bookingsView(){
+  var list=S.bookings||[];
+  if(!list.length) return '<div class="empty">مفيش حجوزات لسه.</div>';
+  return list.map(function(b){
+    var cancelled=b.status==='cancelled';
+    return '<div class="row"><div class="row-top"><div>'+
+      '<div class="row-name">'+esc(b.salon_name||salonName(b.salon_id))+'</div>'+
+      '<div class="row-sub">'+esc(b.service_name||'')+' · '+esc(b.customer_name||'زائرة')+'</div></div>'+
+      '<div style="text-align:left"><div class="code">'+esc(b.code)+'</div>'+
+      '<div style="margin-top:6px"><span class="badge '+(cancelled?'off':'')+'">'+(cancelled?'ملغي':'مؤكد')+'</span></div></div></div>'+
+      '<div class="row-meta"><span>'+esc(b.booking_date)+' · '+esc(b.booking_time)+'</span>'+
+      '<span><b>'+money(b.price)+' ج</b></span>'+
+      (b.phone?'<span class="phone">'+esc(b.phone)+'</span>':'')+
+      '<span>'+esc(d(b.created_at))+'</span></div>'+
+      (cancelled?'':'<div class="acts"><button class="btn btn-ghost btn-sm" data-act="cancel" data-code="'+esc(b.code)+'">إلغاء الحجز</button></div>')+
+      '</div>';
+  }).join('');
+}
+
+function reviewsView(){
+  var list=S.reviews||[];
+  if(!list.length) return '<div class="empty">مفيش تقييمات مكتوبة لسه.</div>';
+  return list.map(function(r){
+    var hidden=r.status!=='published';
+    return '<div class="row"><div class="row-top"><div>'+
+      '<div class="row-name">'+esc(r.name||'عميلة')+' <span class="stars">'+stars(r.rating)+'</span></div>'+
+      '<div class="row-sub">'+esc(salonName(r.salon_id))+' · '+esc(d(r.created_at))+'</div></div>'+
+      '<div><span class="badge '+(hidden?'warn':'')+'">'+(hidden?'مخفي':'منشور')+'</span></div></div>'+
+      '<div class="body-txt">'+esc(r.body)+'</div>'+
+      '<div class="acts"><button class="btn btn-ghost btn-sm" data-act="rev" data-id="'+esc(r.id)+'" data-status="'+(hidden?'published':'hidden')+'">'+(hidden?'إظهار التقييم':'إخفاء التقييم')+'</button></div>'+
+      '</div>';
+  }).join('');
+}
+
+function dashView(){
+  var t=S.tab;
+  app.innerHTML='<div class="top"><div class="brand"><i>X</i><div>Xbeauty<small>الباك أوفيس</small></div></div>'+
+    '<button class="btn btn-ghost btn-sm" data-act="out">خروج</button></div>'+
+    statsView()+
+    '<div class="tabs"><button data-act="tab" data-v="bookings" aria-pressed="'+(t==='bookings')+'">الحجوزات</button>'+
+    '<button data-act="tab" data-v="reviews" aria-pressed="'+(t==='reviews')+'">التقييمات</button></div>'+
+    '<div id="list">'+(S.loading?'<div class="empty">بنحمّل…</div>':(t==='bookings'?bookingsView():reviewsView()))+'</div>';
+}
+
+function load(){
+  if(!PASS){ lockView(); return; }
+  S.loading=true; dashView();
+  Promise.all([rpc('stats'),rpc('bookings'),rpc('reviews')]).then(function(res){
+    if(res[0]&&res[0].error==='auth'){ PASS=''; localStorage.removeItem('xb.admin'); lockView('الكود غلط'); return; }
+    S.stats=res[0]; S.bookings=res[1]; S.reviews=res[2]; S.loading=false; dashView();
+  }).catch(function(){ S.loading=false; dashView(); toast('مش قادرين نحمّل البيانات'); });
+}
+
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-act]'); if(!el) return;
+  var act=el.getAttribute('data-act');
+  if(act==='login'){
+    var v=(document.getElementById('pass')||{}).value||'';
+    v=v.trim(); if(!v){ toast('اكتبي الكود'); return; }
+    PASS=v; localStorage.setItem('xb.admin',v); load();
+  }
+  else if(act==='out'){ PASS=''; localStorage.removeItem('xb.admin'); S.stats=S.bookings=S.reviews=null; lockView(); }
+  else if(act==='tab'){ S.tab=el.getAttribute('data-v'); dashView(); }
+  else if(act==='cancel'){
+    var code=el.getAttribute('data-code');
+    if(!confirm('إلغاء الحجز '+code+'؟')) return;
+    rpc('cancel_booking',{code:code}).then(function(){ toast('اتلغى'); load(); }).catch(function(){ toast('مش قادرين'); });
+  }
+  else if(act==='rev'){
+    var id=el.getAttribute('data-id'), st=el.getAttribute('data-status');
+    rpc('review_status',{id:id,status:st}).then(function(){ toast(st==='hidden'?'اتخفي':'اتنشر'); load(); }).catch(function(){ toast('مش قادرين'); });
+  }
+});
+document.addEventListener('keydown',function(e){ if(e.key==='Enter'&&document.getElementById('pass')){ var b=document.querySelector('[data-act=login]'); if(b) b.click(); } });
+load();
+})();
+</script>
+</body>
+</html>
